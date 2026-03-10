@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/sdk-payment",
+    "description": "Package sdk-payment for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\SdkPayment\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "spatie/laravel-permission": "^6.0",
+        "league/commonmark": "^2.0",
+        "symfony/string": "^7.0"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.0",
+        "rector/rector": "^1.0",
+        "webforge/object-asserter": "^2.0.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
